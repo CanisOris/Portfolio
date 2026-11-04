@@ -1,4 +1,8 @@
-/***** GENERAL STYLING *****/
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Reddit+Sans+Condensed:wght@200..900&display=swap');
+
+@import 'color.css';
 
 /*Affects entire document */
 html {
@@ -34,7 +38,7 @@ body.fade-out {
 h1 {
     text-transform: uppercase;
     /*capitalizing all h1 headings */
-    font-family: "Trebuchet MS", Optima;
+    font-family: Orbitron, "Trebuchet MS", Optima;
     /* Sets the font family of all h1 headings */
     text-align: center;
     /* Centering all h1 elements */
@@ -216,7 +220,7 @@ footer {
     animation: moveNavText 5.75s;
     /* Applies the moveNavText animation for 5.75s */
 
-    /* set fixed width to get rid of the menu tick issue */
+    /* set fixed width to get rid of the menu tick issue on hover */
     width: 174px;
 }
 
