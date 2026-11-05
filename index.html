@@ -7,12 +7,15 @@
     <title>M@ Stewart Portfolio</title>
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <!-- **todo do some test with this one -->
-     <!-- can it take svgs? -->
+    <!-- can it take svgs? -->
     <!-- <link rel="shortcut icon" type="img/jpg" href="images/coding_icon.png"> -->
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <link rel="stylesheet" type="text/css" href="stylesheet/main.css?v=2">
+    <link rel="stylesheet" type="text/css" href="./stylesheet/main.css?v=3">
+    <link rel="stylesheet" type="text/css" href="./stylesheet/slideshow.css">
+    <link rel="stylesheet" type="text/css" href="./stylesheet/img.css">
     <script src="./js1/site.js" defer></script>
+    <script src="./js1/slideshow.js" defer></script>
     <script>
         // Allow the desktop menu entrance only for the initial desktop view.
         // changing back from phone view it was loading the menu animation again
@@ -50,6 +53,7 @@
         <div class="Desktop_Menu">
             <a class="active" href="#Home">Home</a>
             <a href="#About">About</a>
+            <a href="#Slideshow">Slideshow</a>
             <a href="#GitHub">GitHub</a>
             <a href="#Contact">Contact</a>
         </div>
@@ -66,7 +70,8 @@
             <div class="Menu_Links">
                 <a href="#Home">Home</a>
                 <a href="#About">About</a>
-                <a href="#GitHub">GitHub</a>
+                <a href="#Slideshow">Slideshow</a>
+            <a href="#GitHub">GitHub</a>
                 <a href="#Contact">Contact</a>
             </div>
         </details>
@@ -113,34 +118,71 @@
     <!--GitHub section-->
     <div class="Row" id="github-container">
         <!--Left column-->
-        <div class="Column_1">
-            <h1><a src="https://github.com/canisoris" target="_blank"><img id="github" src="./images/GitHub.png"
-                        alt="GitHub Logo"></a>
-                <div class="title">GitHub</div>
-            </h1>
-            <p>You can view my coding projects on my GitHub profile here:</p>
-            <ul>
-                <li>Window WPF</li>
-                <li>React</li>
-                <li>Console</li>
+        <div class="Column_1 Slideshow_Column">
+            <!-- Slideshow section added -->
+            <div id="Slideshow">
+                <div id="Slideshow_Background">
+                    <div id="Slideshow_Container">
+                        <!-- Slide 1 of 6 -->
+                        <div class="mySlides fade">
+                            <img class="Slideshow_Images" src="./images/Contact.jpg" alt="Picture of yourself">
+                            <div class="text">I'm available to assist you on your project!</div>
+                        </div>
+                        <!-- Slide 2 of 6 -->
+                        <div class="mySlides fade">
+                            <img class="Slideshow_Images" src="./images/Employers.jpg" alt="Companies worked for">
+                            <div class="text">Full-stack software developer creating solutions across industries.
+                            </div>
+                        </div>
+                        <!-- Slide 3 of 6 -->
+                        <div class="mySlides fade">
+                            <img class="Slideshow_Images" src="./images/msgBoard.jpg" alt="msg">
+                            <!-- <div class="text"></div> -->
+                            <div class="image-overlay">
+                                <h2>Code Skills</h2>
+                                <p>C#, JavaScript, Python, and SQL</p>
+                            </div>
+                        </div>
+                        <!-- Slide 4 of 6 -->
+                        <div class="mySlides fade">
+                            <img class="Slideshow_Images" src="./images/msgBoard.jpg" alt="msg">
+                            <div class="image-overlay">
+                                <h2>Systems Integrations</h2>
+                                <p>ETL and Data Pipeline Integrations</p>
+                            </div>
+                        </div>
+                        <!-- Slide 5 of 6 -->
+                        <div class="mySlides fade">
+                            <img class="Slideshow_Images" src="./images/msgBoard.jpg" alt="msg">
+                            <div class="text"></div>
+                            <div class="image-overlay">
+                                <h2>Database Administration</h2>
+                                <p>back end development, databases and SQL.</p>
+                            </div>
+                        </div>
+                        <!-- Slide 6 of 6 -->
+                        <div class="mySlides fade">
+                            <img class="Slideshow_Images imgSize" src="./images/me.png" alt="M@Stewart">
+                            <div class="text"><a class="white-text contact" href="#Contact">Contact me now!</a>
+                            </div>
+                        </div>
+                        <!-- Previous and next buttons -->
+                        <a class="Previous" onclick="plusSlides(-1)">&#10094;</a>
+                        <a class="Next" onclick="plusSlides(1)">&#10095;</a>
+                    </div>
+                    <br> <!-- Adds a space between the slideshow images and the dots -->
 
-
-
-                <li>Tech Academy</li>
-                <ul>
-                    <li>
-                        <a href="https://canisoris.github.io/JAVASCRIPT-PROJECTS/" target="_blank"
-                            rel="noopener noreferrer">JavaScript Projects</a>
-                    </li>
-                    <li>
-                        <a href="https://canisoris.github.io/HTML-AND-CSS-PROJECTS/" target="_blank"
-                            rel="noopener noreferrer">HTML/CSS Projects</a>
-
-                    </li>
-                </ul>
-            </ul>
-
-
+                    <!-- Slideshow dots (these are another way for users to navigate through the slideshow) -->
+                    <div style="text-align: center">
+                        <span class="dot" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                        <span class="dot" onclick="currentSlide(4)"></span>
+                        <span class="dot" onclick="currentSlide(5)"></span>
+                        <span class="dot" onclick="currentSlide(6)"></span>
+                    </div>
+                </div>
+            </div>
         </div>
         <!--Right column-->
         <div class="Column_2 Projects_Section">
@@ -158,8 +200,9 @@
                             height="854" loading="lazy">
                         <h3>3D Vector Data Explorer</h3>
                     </a>
-                    <p>Created this to study vector data and structures. Explore document vectors in an interactive 3D visualization to discover patterns and clusters.
-                
+                    <p>Created this to study vector data and structures. Explore document vectors in an interactive 3D
+                        visualization to discover patterns and clusters.
+
                     </p>
                     <span class="Project_Status">Active Experiment</span>
                 </article>
@@ -168,8 +211,8 @@
                     <h2>Exploring Time & Shape</h2>
                     <a class="Project_Link" href="https://canisoris.github.io/Reactive/?app=base10clock.jsx"
                         target="_blank" rel="noopener noreferrer">
-                        <img class="Project_Image_Tall enhanced2-image" src="./images/clock.png" alt="timeline watch" width="1565"
-                            height="854" loading="lazy">
+                        <img class="Project_Image_Tall enhanced2-image" src="./images/clock.png" alt="timeline watch"
+                            width="1565" height="854" loading="lazy">
                         <h3>Clock Calendar Task: React</h3>
                     </a>
                     <p>Calendar / Task List - mostly playing with the interface</p>
@@ -179,21 +222,22 @@
                     <span class="Project_Number" aria-hidden="true">03</span>
                     <h2>Database Designer App</h2>
                     <p>Make save and load database designs: I have used this to communicate to and from AI</p>
-                    <a class="Project_Link" href="https://canisoris.github.io/Reactive/?app=dbdesign"
-                        target="_blank" rel="noopener noreferrer">
-                        <img class="Project_Image_Tall enhanced2-image" src="./images/dbdiag.png" alt="db app" width="1565"
-                            height="854" loading="lazy">
+                    <a class="Project_Link" href="https://canisoris.github.io/Reactive/?app=dbdesign" target="_blank"
+                        rel="noopener noreferrer">
+                        <img class="Project_Image_Tall enhanced2-image" src="./images/dbdiag.png" alt="db app"
+                            width="1565" height="854" loading="lazy">
                     </a>
                     <span class="Project_Status">Active Experiment</span>
                 </article>
                 <article class="Project_Card">
                     <span class="Project_Number" aria-hidden="true">04</span>
                     <h2>Complex to Simple</h2>
-                    <p>I like the idea visualizing complex things into simple things. This is an experiement to do that.  Load directory structures to json then to image. </p>
+                    <p>I like the idea visualizing complex things into simple things. This is an experiement to do that.
+                        Load directory structures to json then to image. </p>
                     <a class="Project_Link" href="https://canisoris.github.io/Reactive/?app=treeshapevisualizer"
                         target="_blank" rel="noopener noreferrer">
-                        <img class="Project_Image_Tall enhanced2-image" src="./images/TreeShape.png" alt="db app" width="1565"
-                            height="854" loading="lazy">
+                        <img class="Project_Image_Tall enhanced2-image" src="./images/TreeShape.png" alt="db app"
+                            width="1565" height="854" loading="lazy">
                     </a>
                     <span class="Project_Status">Active Experiment</span>
                 </article>
@@ -203,10 +247,27 @@
 
     <!--Contact section-->
     <div class="Row" id="Contact">
-        <!--Contact image, left column-->
-        <div class="Column_2">
-            <img class="img-contact" src="./images/Contact.jpg" alt="Contact_Image">
-        </div>
+        <!--GitHub links, left column-->
+        <section class="Column_2 GitHub_Panel" id="GitHub" aria-labelledby="github-heading">
+            <h1 id="github-heading">
+                <a href="https://github.com/canisoris" target="_blank" rel="noopener noreferrer">
+                    <img class="GitHub_Logo" src="./images/GitHub.png" alt="GitHub profile">
+                </a>
+                GitHub
+            </h1>
+            <p>You can view my coding projects on my <a href="https://github.com/canisoris" target="_blank" rel="noopener noreferrer">GitHub profile</a>:</p>
+            <ul>
+                <li>Window WPF</li>
+                <li>React</li>
+                <li>Console</li>
+                <li>Tech Academy
+                    <ul>
+                        <li><a href="https://canisoris.github.io/JAVASCRIPT-PROJECTS/" target="_blank" rel="noopener noreferrer">JavaScript Projects</a></li>
+                        <li><a href="https://canisoris.github.io/HTML-AND-CSS-PROJECTS/" target="_blank" rel="noopener noreferrer">HTML/CSS Projects</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
         <!--Contact form, right column-->
         <div class="Column_1">
             <h1>Contact</h1>

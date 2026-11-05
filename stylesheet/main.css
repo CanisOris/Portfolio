@@ -70,3 +70,25 @@ body {
 .enhanced2-image:hover {
   filter: brightness(1.6) contrast(1.2) saturate(2.4);
 }
+
+/* GitHub content now sits beside the contact form. */
+#Contact .GitHub_Panel {
+    display: block;
+    padding: clamp(20px, 3vw, 48px);
+    scroll-margin-top: 70px;
+}
+#Contact .GitHub_Panel h1 {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin: 0 0 1rem;
+}
+#Contact .GitHub_Panel .GitHub_Logo {
+    display: block;
+    width: 64px;
+    max-width: 64px;
+    height: auto;
+    border-radius: 8px;
+}
+#Contact .GitHub_Panel ul { padding-left: 1.5rem; }
+#Contact .GitHub_Panel li { margin-block: 0.5rem; }
