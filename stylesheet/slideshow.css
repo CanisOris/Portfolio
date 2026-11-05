@@ -202,7 +202,7 @@
 
 /***** End Slideshow Styling *****/
 /* Fit the slideshow to its column on desktop and mobile. */
-.Slideshow_Column { padding: clamp(20px, 3vw, 48px); display: grid; align-items: center; }
+.Slideshow_Column { padding: clamp(20px, 3vw, 48px); display: grid; align-items: start; align-content: start; }
 #Slideshow { min-width: 0; scroll-margin-top: 70px; }
 #Slideshow_Container { width: calc(100% - 64px); }
 #Slideshow .Previous, #Slideshow .Next { padding: 8px; font-size: clamp(24px, 4vw, 48px); }

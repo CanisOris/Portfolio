@@ -361,8 +361,9 @@ img {
 
 /* ========[Projects]================================================================ */
 .Projects_Section {
+    container-type: inline-size;
     padding: clamp(20px, 3vw, 48px);
-    align-content: center;
+    align-content: start;
     gap: 16px;
 }
 
@@ -380,8 +381,8 @@ img {
 
 .Projects_Grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
-    gap: 16px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
     min-width: 0;
 }
 
@@ -391,6 +392,7 @@ img {
 }
 
 .Project_Card {
+    scroll-snap-align: start;
     display: flex;
     flex-direction: column;
     gap: 16px;
@@ -456,26 +458,7 @@ img {
     font: 600 0.75rem/1.5 Arial, sans-serif;
 }
 
-@media (max-width: 768px) {
-    .Projects_Hint {
-        display: block;
-    }
 
-    .Projects_Grid {
-        grid-template-columns: none;
-        grid-auto-flow: column;
-        grid-auto-columns: 85%;
-        overflow-x: auto;
-        padding-block-end: 16px;
-        scroll-snap-type: x mandatory;
-        scrollbar-width: thin;
-        scrollbar-color: var(--accent-gold) var(--bg-panel-dark);
-    }
-
-    .Project_Card {
-        scroll-snap-align: center;
-    }
-}
 
 /* ========[Footer]================================================================== */
 
@@ -506,3 +489,21 @@ footer p img {
     border: 0;
 }
 
+
+/* Keep all four projects visible together on desktop. */
+.Projects_Grid .Project_Card { padding: clamp(8px, 0.8vw, 16px); gap: 12px; }
+.Projects_Grid .Project_Card h2 { font-size: clamp(14px, 1vw, 18px); }
+.Projects_Grid .Project_Link h3 { font-size: clamp(14px, 1vw, 18px); }
+.Projects_Grid .Project_Card p { font-size: clamp(12px, 0.8vw, 16px); }
+@container (max-width: 700px) {
+    .Projects_Grid {
+        grid-template-columns: none;
+        grid-template-rows: auto;
+        grid-auto-flow: column;
+        grid-auto-columns: 85%;
+        overflow-x: auto;
+        padding-block-end: 16px;
+        scroll-snap-type: x mandatory;
+    }
+    .Projects_Hint { display: block; }
+}
